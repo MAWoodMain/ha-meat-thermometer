@@ -1,0 +1,15 @@
+name: Protocol and package tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run hardware-independent checks
+        run: |
+          python3 -m unittest discover -s tests -p test_protocol.py -v
+          python3 -m unittest discover -s tests -p test_package.py -v
