@@ -61,6 +61,12 @@ Download the [repository ZIP](https://github.com/MAWoodMain/ha-meat-thermometer/
 
 Read the [contributor guide](CONTRIBUTING.md) for test commands and guidance on adding a receiver. Please keep Bluetooth addresses, raw phone reports and household details out of public issues.
 
-Thanks to [makerwolf's Meatmeet S Pro ESPHome project](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome) for documenting the initial temperature layout. See the [Meatmeet station battery exchange](docs/meatmeet-s-pro.md#86-station-battery) and [Ninja temperature decoding](docs/ninja-wp100.md#4-payload-decoding) for the evidence behind these readings. This independent community project is unaffiliated with the manufacturers.
+## Credits
+
+Our Meatmeet S Pro support builds on [makerwolf](https://github.com/makerwolf)'s original [Meatmeet S Pro ESPHome integration](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome). Thank you, makerwolf, for reverse-engineering the Bluetooth protocol and documenting how to read all five probe zones and the ambient temperature.
+
+We used that work as the starting point for the Home Assistant receiver. Our [Meatmeet specification](docs/meatmeet-s-pro.md#86-station-battery) explains how we later verified the separate station and probe battery readings.
+
+This independent community project is unaffiliated with the manufacturers.
 
 [MIT licence](LICENSE)
