@@ -6,6 +6,12 @@
 
 The integration connects to the **base** and exposes five internal temperature zones, ambient temperature and two independent battery readings. The base handles communication with its probe. A fresh notification proves that the base is responding. It cannot establish when the probe last sampled the food.
 
+## Protocol credits
+
+This implementation builds on [makerwolf’s Meatmeet S Pro ESPHome integration](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome). Its [Bluetooth protocol documentation](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome#technical-details) identified the notification and write characteristics, the 54-byte measurement frame and the offsets for all six temperature readings. We used those findings to implement the Home Assistant decoder.
+
+We verified probe charge at byte 15 and identified the [separate station battery exchange](#86-station-battery) by comparing Bluetooth captures with readings in the Meatmeet app.
+
 ## 1. Setup and identity
 
 | Item | Behaviour |
