@@ -1,0 +1,27 @@
+{
+  "domain": "meat_thermometer",
+  "name": "Meat Thermometer",
+  "bluetooth": [
+    {
+      "connectable": true,
+      "local_name": "ME_BOX02"
+    },
+    {
+      "connectable": false,
+      "local_name": "Ninja-WP100-R"
+    }
+  ],
+  "codeowners": [
+    "@MAWoodMain"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/MAWoodMain/ha-meat-thermometer",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/MAWoodMain/ha-meat-thermometer/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
