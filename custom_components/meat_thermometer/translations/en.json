@@ -1,0 +1,29 @@
+{
+  "title": "Meat Thermometer",
+  "config": {
+    "flow_title": "{model} ({address})",
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Add {model}",
+        "description": "Set up the receiver at {address}? Disconnect the phone app so the receiver can communicate with Home Assistant."
+      },
+      "user": {
+        "title": "Add a meat thermometer",
+        "description": "Wake the receiver and disconnect the phone app. Enter the address shown for ME_BOX02 or Ninja-WP100-R in the Bluetooth advertisement monitor.",
+        "data": {
+          "address": "Receiver Bluetooth address"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Use a Bluetooth address such as AA:BB:CC:DD:EE:FF.",
+      "not_found": "No recent advertisement. Check range, wake the receiver and disconnect the phone app.",
+      "wrong_device": "The device name does not match a supported thermometer.",
+      "not_connectable": "Meatmeet needs a Bluetooth adapter or proxy that supports active connections."
+    },
+    "abort": {
+      "already_configured": "This thermometer has already been added.",
+      "unsupported": "This receiver model is not supported."
+    }
+  }
+}
