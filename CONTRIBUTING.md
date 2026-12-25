@@ -1,6 +1,6 @@
 # Contributing
 
-Start with the [protocol notes](docs/protocol.md). Please describe the model and firmware, Home Assistant version, Bluetooth adapter or proxy, expected reading and observed result. A short redacted payload with a matching app reading is particularly useful. Keep addresses, account information, screenshots of other devices and full phone logs private.
+Start with the [Meatmeet S Pro](docs/meatmeet-s-pro.md) or [Ninja WP100](docs/ninja-wp100.md) functional specification. Please describe the model and firmware, Home Assistant version, Bluetooth adapter or proxy, expected reading and observed result. A short redacted payload with a matching app reading is particularly useful. Keep addresses, account information, screenshots of other devices and full phone logs private.
 
 ## Reproduce the checks
 
@@ -23,7 +23,7 @@ The receiver tests use Home Assistant's sensor classes with simulated Bluetooth 
 2. Write a small packet decoder and synthetic tests for valid, truncated and out-of-range samples. Include a test for legitimate zero battery levels.
 3. Register the name in `models.py` and the Bluetooth matcher in `manifest.json`. Keep matches narrow to avoid prompting owners of unrelated devices.
 4. Add a receiver module and register it in `sensor.RECEIVERS`. Keep timers and tasks local to each config entry. Test disconnect, reload, identical readings and duplicate discovery.
-5. Document the receiver's limits and update the support table. Mark unverified fields as diagnostics.
+5. Add a standalone specification to the [receiver index](docs/protocol.md) and update the support table. Include a synthetic packet, expected entity values, timeout behaviour and acceptance checks. Mark unverified fields as diagnostics.
 
 ## Hardware checklist for the preview
 
