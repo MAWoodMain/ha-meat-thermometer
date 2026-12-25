@@ -8,14 +8,14 @@ Follow a cook from Home Assistant using a **Meatmeet S Pro** or **Ninja WP100**.
 
 Tested offline with recorded packets and simulated Bluetooth sessions. The combined integration still needs a live installation test. Use a separate thermometer to check food temperatures. A receiver can repeat an old measurement.
 
-[Install with HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=MAWoodMain&repository=ha-meat-thermometer&category=integration) · [Setup](#connect-a-thermometer) · [Dashboard example](docs/dashboard.md) · [Protocol notes](docs/protocol.md) · [Report a problem](https://github.com/MAWoodMain/ha-meat-thermometer/issues/new)
+[Install with HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=MAWoodMain&repository=ha-meat-thermometer&category=integration) · [Setup](#connect-a-thermometer) · [Dashboard example](docs/dashboard.md) · [Functional specifications](docs/protocol.md) · [Report a problem](https://github.com/MAWoodMain/ha-meat-thermometer/issues/new)
 
 ## Supported receivers
 
 | Model | Bluetooth name | Readings | Bluetooth requirement |
 | --- | --- | --- | --- |
-| Meatmeet S Pro | `ME_BOX02` | Zones 1–5, ambient, station battery, probe battery | One active connection to the base |
-| Ninja WP100 | `Ninja-WP100-R` | Tip, ambient, last temperature packet and raw byte 1 | Active scanning to receive scan responses |
+| [Meatmeet S Pro](docs/meatmeet-s-pro.md) | `ME_BOX02` | Zones 1–5, ambient, station battery, probe battery | One active connection to the base |
+| [Ninja WP100](docs/ninja-wp100.md) | `Ninja-WP100-R` | Tip, ambient, last temperature packet and raw byte 1 | Active scanning to receive scan responses |
 
 Each receiver has its own entry. You can use both at once. Other models need a verified decoder. The Ninja raw value is **unconfirmed** and has no percentage unit.
 
@@ -61,6 +61,6 @@ Download the [repository ZIP](https://github.com/MAWoodMain/ha-meat-thermometer/
 
 Read the [contributor guide](CONTRIBUTING.md) for test commands and guidance on adding a receiver. Please keep Bluetooth addresses, raw phone reports and household details out of public issues.
 
-Thanks to [makerwolf's Meatmeet S Pro ESPHome project](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome) for documenting the initial temperature layout. The station battery request and Ninja decoding are described in the [protocol notes](docs/protocol.md). This independent community project is unaffiliated with the manufacturers.
+Thanks to [makerwolf's Meatmeet S Pro ESPHome project](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome) for documenting the initial temperature layout. See the [Meatmeet station battery exchange](docs/meatmeet-s-pro.md#86-station-battery) and [Ninja temperature decoding](docs/ninja-wp100.md#4-payload-decoding) for the evidence behind these readings. This independent community project is unaffiliated with the manufacturers.
 
 [MIT licence](LICENSE)
